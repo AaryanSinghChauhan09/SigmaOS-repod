@@ -1,16 +1,16 @@
 [component]
 name = "SigmaOS-repod"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "SigmaOS repod component (Arch Linux inspired)"
-upstream = []
+upstream = ["https://github.com/archlinux/repod"]
 
 [contract]
-provides = ["component"]
+provides = ["repod-config", "repod-db", "mirror-listing"]
 depends_on = []
 
 [maturity]
 status = "Implemented"
-test_evidence = "Compiles and passes AAA unit tests"
+test_evidence = "cargo test: 5 tests pass (config/db parse + roundtrip)"
 next_milestone = "Hardware and runtime integration"
