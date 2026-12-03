@@ -3,7 +3,7 @@ name = "SigmaOS-repod"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS repod component (Arch Linux inspired)"
+description = "SigmaOS repod component (SigmaOS inspired)"
 upstream = ["https://github.com/archlinux/repod"]
 
 [contract]

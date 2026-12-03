@@ -1,6 +1,6 @@
 # SigmaOS-repod
 
-SigmaOS repod component (Arch Linux inspired)
+SigmaOS repod component (SigmaOS inspired)
 
 - **Category:** Version Control
 - **Engine:** vcs
