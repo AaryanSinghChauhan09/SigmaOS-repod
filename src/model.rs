@@ -33,7 +33,10 @@ impl RepodDb {
 
     /// All entries in a given repo path.
     pub fn in_repo(&self, repo_path: &str) -> &[DbEntry] {
-        self.entries.get(repo_path).map(Vec::as_slice).unwrap_or(&[])
+        self.entries
+            .get(repo_path)
+            .map(Vec::as_slice)
+            .unwrap_or(&[])
     }
 }
 
@@ -136,7 +139,10 @@ mod tests {
 
     #[test]
     fn test_parse_config() {
-        let cfg = parse_config("url = https://mirror/\narches = x86_64,any\nrepos = extra,core\nrequire_sig = true\n").unwrap();
+        let cfg = parse_config(
+            "url = https://mirror/\narches = x86_64,any\nrepos = extra,core\nrequire_sig = true\n",
+        )
+        .unwrap();
         assert_eq!(cfg.url, "https://mirror/");
         assert_eq!(cfg.arches, vec!["x86_64", "any"]);
         assert!(cfg.require_sig);

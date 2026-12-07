@@ -15,4 +15,4 @@ pub mod error;
 pub mod model;
 
 pub use error::RepodError;
-pub use model::{DbEntry, RepodConfig, RepodDb, parse_config, parse_db, render_db};
+pub use model::{parse_config, parse_db, render_db, DbEntry, RepodConfig, RepodDb};
