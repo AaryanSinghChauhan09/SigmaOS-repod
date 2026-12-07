@@ -31,6 +31,11 @@ impl RepodDb {
         self.entries.values().map(Vec::len).sum()
     }
 
+    /// Whether the database holds no entries.
+    pub fn is_empty(&self) -> bool {
+        self.len() == 0
+    }
+
     /// All entries in a given repo path.
     pub fn in_repo(&self, repo_path: &str) -> &[DbEntry] {
         self.entries
