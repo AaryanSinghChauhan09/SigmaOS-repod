@@ -1,6 +1,6 @@
 ---
 name: sigmaos-repod-maintenance
-description: Maintain SigmaOS-repod (system): SigmaOS repod component (SigmaOS inspired)
+description: "Maintain SigmaOS-repod (system): SigmaOS repod component (SigmaOS inspired)"
 ---
 
 # SigmaOS-repod Maintenance & Parity Skill
