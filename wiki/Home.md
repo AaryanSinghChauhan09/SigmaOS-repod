@@ -1,6 +1,6 @@
 # SigmaOS-repod
 
-SigmaOS repod component (SigmaOS inspired)
+Error types for the repod component.
 
 ## Overview
 
