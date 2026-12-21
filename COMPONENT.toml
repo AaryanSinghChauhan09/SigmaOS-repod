@@ -3,7 +3,7 @@ name = "SigmaOS-repod"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Error types for the repod component"
+description = "Rust implementation of `archlinux/repod`: the repository database file"
 upstream = ["https://github.com/archlinux/repod"]
 
 [contract]

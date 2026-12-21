@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS repod component (SigmaOS inspired)
+- **Description:** Rust implementation of `archlinux/repod`: the repository database file
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-repod` · Version `0.1.0` · Kind `vcs` · Category `Version Control`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
