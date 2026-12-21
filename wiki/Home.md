@@ -4,7 +4,7 @@ Error types for the repod component.
 
 ## Overview
 
-`SigmaOS-repod` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-repod` — Rust implementation of `archlinux/repod`: the repository database file. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
