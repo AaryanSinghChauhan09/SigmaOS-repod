@@ -1,6 +1,6 @@
 # SigmaOS-repod
 
-- **Description:** Error types for the repod component
+- **Description:** Rust implementation of `archlinux/repod`: the repository database file
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~201 non-empty LOC
 - **Tests:** `tests/` present
