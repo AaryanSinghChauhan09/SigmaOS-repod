@@ -4,7 +4,7 @@ SigmaOS repod component (SigmaOS inspired)
 
 ## Component contract
 
-- **Provides:** repod-config, repod-db, mirror-listing
+- **Provides:** `repod-config`, `repod-db`, `mirror-listing`
 - **Maturity:** Implemented
 - **Language:** rust
 
