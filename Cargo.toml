@@ -3,7 +3,7 @@ name = "SigmaOS-repod"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS repod component"
+description = "Rust implementation of `archlinux/repod`: the repository database file"
 
 [lib]
 name = "repod"
